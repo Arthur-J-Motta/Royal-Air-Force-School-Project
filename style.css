@@ -1,0 +1,207 @@
+/* ===========================
+   CONFIGURAÇÃO GERAL
+=========================== */
+
+body{
+    margin:0;
+    min-height:100vh;
+    background:#101820;
+    color:#d9e2e8;
+    font-family:Consolas,"Courier New",monospace;
+}
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+
+.header-raf{
+    width:100%;
+    text-align:center;
+    padding-top:25px;
+}
+
+.header-raf pre{
+    margin:0;
+    font-size:16px;
+    line-height:1.2;
+    white-space:pre;
+}
+
+.titulo{
+    color:#d4af37;
+    text-shadow:0 0 8px rgba(212,175,55,.35);
+    margin-bottom:30px;
+}
+
+/* ===========================
+   MENU + LOGO
+=========================== */
+
+.estrutura{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+}
+
+/* Caixa do menu */
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.menu pre{
+    margin:0;
+    line-height:1.2;
+}
+
+/* Cada linha do menu */
+
+.menu-item{
+    display:block;
+    text-decoration:none;
+    color:#d9e2e8;
+    transition:.2s;
+}
+
+.menu-item pre{
+    color:inherit;
+    margin:0;
+}
+
+.menu-item:hover{
+    color:#d4af37;
+    text-shadow:0 0 8px rgba(212,175,55,.6);
+}
+
+/* Logo */
+
+.logo-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo-box img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+}
+
+/* ===========================
+   LINKS GERAIS
+=========================== */
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+/* ===========================
+   LINHA DIVISÓRIA
+=========================== */
+
+hr{
+    width:80%;
+    border:none;
+    height:2px;
+    background:#d4af37;
+}
+
+/* ===========================
+   PAINÉIS
+=========================== */
+
+.centralizar,
+.painel,
+.painel-aeronaves,
+.painel-pilotos,
+.painel-esquadroes,
+.painel-bases,
+.painel-missoes,
+.painel-manutencoes,
+.painel-pesquisa{
+    display:flex;
+    justify-content:center;
+    width:100%;
+}
+
+.centralizar pre,
+.painel pre,
+.painel-aeronaves pre,
+.painel-pilotos pre,
+.painel-esquadroes pre,
+.painel-bases pre,
+.painel-missoes pre,
+.painel-manutencoes pre,
+.painel-pesquisa pre{
+    background:#17232e;
+    border:1px solid #536878;
+    border-radius:8px;
+    padding:25px;
+    color:#d9e2e8;
+    box-shadow:
+        0 0 15px rgba(0,0,0,.6),
+        inset 0 0 20px rgba(255,255,255,.03);
+}
+
+/* ===========================
+   BOTÃO VOLTAR
+=========================== */
+
+.voltar{
+    text-align:center;
+    margin:15px 0;
+}
+
+.voltar a{
+    color:#d4af37;
+}
+
+.voltar a:hover{
+    color:#ffffff;
+}
+
+/* ===========================
+   RODAPÉ
+=========================== */
+
+.rodape{
+    text-align:center;
+    color:#8b98a5;
+    margin:25px 0;
+    font-size:14px;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+=========================== */
+
+@media (max-width:900px){
+
+    .estrutura{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .logo-box img{
+        width:100px;
+        height:100px;
+    }
+
+    .centralizar pre,
+    .painel pre,
+    .painel-aeronaves pre,
+    .painel-pilotos pre,
+    .painel-esquadroes pre,
+    .painel-bases pre,
+    .painel-missoes pre,
+    .painel-manutencoes pre,
+    .painel-pesquisa pre{
+        font-size:14px;
+        overflow:auto;
+    }
+
+}
